@@ -1,0 +1,10 @@
+{
+  "name": "studybud",
+  "version": "0.1.0",
+  "description": "Study sessions, focus timer, XP and streaks for UBC students.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
