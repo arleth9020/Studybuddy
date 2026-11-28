@@ -15,6 +15,9 @@ node server.js --reset  # wipe data.json and reload the demo data
 
 Sign in with any `name@student.ubc.ca` email, then pick your full name and @username. Demo students: @mayap, @leo.chen, @jordank, @priya.s (they accept friend requests after about 5 seconds). Email sending isn't wired up yet, so the 6-digit code shows on screen.
 
+ACCES IT HERE:
+https://studybud-ecru.vercel.app
+
 ## What works (spec MVP)
 
 - UBC-only sign-in with a one-time code, profile setup (name, faculty, year, courses)
